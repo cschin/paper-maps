@@ -1,0 +1,41 @@
+id	kind	part	text
+F1	figure-missing	p19	Figure 3 is cited, but no caption for it was found
+F2	figure-missing	p37	Figure 9 is cited, but no caption for it was found
+F3	figure-missing	p48	Figure 10 is cited, but no caption for it was found
+F4	citation-no-entry	p47	the callout [57,58] (57) has no entry in the reference list
+F5	citation-no-entry	p47	the callout [57,58] (58) has no entry in the reference list
+F6	citation-no-entry	p47	the callout [59] (59) has no entry in the reference list
+F7	citation-no-entry	p50	the callout [60] (60) has no entry in the reference list
+F8	citation-no-entry	p50	the callout [61–64] (61) has no entry in the reference list
+F9	citation-no-entry	p50	the callout [61–64] (62) has no entry in the reference list
+F10	citation-no-entry	p50	the callout [61–64] (63) has no entry in the reference list
+F11	citation-no-entry	p50	the callout [61–64] (64) has no entry in the reference list
+F12	citation-no-entry	p59	the callout (supported by the French National Research Agency under France 2030, ANR-22-EXAT-0001 to 0004) (france:2030) has no entry in the reference list
+F13	citation-no-entry	p64	the callout [12,65] (65) has no entry in the reference list
+F14	citation-no-entry	p69	the callout [66] (66) has no entry in the reference list
+F15	citation-no-entry	p70	the callout [68] (68) has no entry in the reference list
+F16	citation-no-entry	p70	the callout [69] (69) has no entry in the reference list
+F17	citation-no-entry	p70	the callout [70] (70) has no entry in the reference list
+F18	citation-no-entry	p70	the callout [71] (71) has no entry in the reference list
+F19	citation-no-entry	p70	the callout [73] (73) has no entry in the reference list
+F20	citation-no-entry	p70	the callout [74] (74) has no entry in the reference list
+F21	citation-no-entry	p70	the callout [75] (75) has no entry in the reference list
+F22	citation-no-entry	p71	the callout [77] (77) has no entry in the reference list
+F23	citation-no-entry	p71	the callout [69] (69) has no entry in the reference list
+F24	citation-no-entry	p78	the callout [78] (78) has no entry in the reference list
+F25	citation-no-entry	p78	the callout [79] (79) has no entry in the reference list
+F26	citation-no-entry	p78	the callout [80] (80) has no entry in the reference list
+F27	citation-no-entry	p78	the callout [81] (81) has no entry in the reference list
+F28	citation-no-entry	p91	the callout [76] (76) has no entry in the reference list
+F29	citation-no-entry	p102	the callout [82] (82) has no entry in the reference list
+F30	citation-no-entry	p108	the callout (CCAP 1982/1) (ccap:1982) has no entry in the reference list
+F31	citation-no-entry	p117	the callout [59] (59) has no entry in the reference list
+F32	citation-no-entry	p120	the callout [60] (60) has no entry in the reference list
+F33	citation-no-entry	fig7	the callout [66] (66) has no entry in the reference list
+F34	citation-no-entry	p128	the callout [70] (70) has no entry in the reference list
+F35	citation-no-entry	p128	the callout [66,67] (66) has no entry in the reference list
+F36	citation-no-entry	p128	the callout [66,67] (67) has no entry in the reference list
+F37	citation-no-entry	p128	the callout [69] (69) has no entry in the reference list
+F38	entry-not-cited	ref42	reference 42 is never cited: (68) L. Reifenrath et al., LoL-align: sensitive and fast probabilistic protein structure a
+F39	entry-not-cited	ref43	reference 43 is never cited: (69) M. van Kempen et al., Fast and accurate protein structure search with Foldseek. Natur
+F40	entry-not-cited	ref54	reference 54 is never cited: (80) F. Holst et al., Helixer: ab initio prediction of primary eukaryotic gene models comb

@@ -26,3 +26,13 @@ GitHub Pages serves `main` / (root); it updates a minute or so after each push.
 
 ## Maps
 
+### Scaling agentic discovery reveals anomalous biological phenomena
+
+- Folder: `maps/scaling-agentic-discovery/`
+- Paper: https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf
+- Licence of the paper's text: Public domain (as stated by the site maintainer; the PDF itself carries no licence statement)
+- Known reading errors:
+  - Reference entries were numbered by position, not by the paper's own numbers, so citations from (40) on show as having no entry (findings F4 to F40).
+  - The Figure 3 caption was read in as a paragraph (p29), so F1 reports Figure 3 as having no caption.
+  - The part read as fig3 is the paper's Figure 4.
+
